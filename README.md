@@ -2,7 +2,7 @@
 
 **Aluno:** Leonardo da Silva Irineu  
 **Curso:** Desenvolvimento de Software Multiplataforma  
-**Turma:** 2º semestre de 2025
+**Turma:** 1º semestre de 2025
 
 ---
 
