@@ -343,6 +343,13 @@ p {
   text-decoration: none;
 }
 
+.project-private {
+  align-self: flex-start;
+  margin-top: auto;
+  color: var(--muted);
+  font-weight: 900;
+}
+
 .timeline {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

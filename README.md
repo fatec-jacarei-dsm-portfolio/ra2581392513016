@@ -2,7 +2,7 @@
 
 **Aluno:** Leonardo da Silva Irineu  
 **Curso:** Desenvolvimento de Software Multiplataforma  
-**Turma:** 2º semestre de 2025
+**Turma:** 1º semestre de 2025
 
 ---
 
@@ -15,5 +15,5 @@
 **Vídeos de Apresentação**
 
 2DSM - [Vídeo](https://youtu.be/2OVqP-VX1KM)  
-4DSM - Vídeo a inserir  
+4DSM - [Vídeo](https://youtu.be/hxpIbtJzMRE)  
 6DSM - Vídeo a inserir
